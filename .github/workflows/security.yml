@@ -68,7 +68,7 @@ jobs:
       - name: Run bun audit
         run: |
           audit_exit=0
-          bun audit --json > audit.json || audit_exit=$?
+          : > audit.json  # FAULT INJECTION: simulate audit producing no output
 
           # Fail closed on every event when the audit itself broke (network,
           # registry, CLI error): advisory findings are a valid result and stay
