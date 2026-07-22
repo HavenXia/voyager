@@ -1,5 +1,6 @@
 {
   "name": "gemini-voyager",
+  "//": "security workflow validation - temporary",
   "version": "1.6.0",
   "description": "A better workspace for Gemini, Claude, and ChatGPT: prompts, reading tools, organization, export, and more.",
   "packageManager": "bun@1.3.12",
