@@ -68,7 +68,7 @@ jobs:
       - name: Run bun audit
         run: |
           audit_exit=0
-          : > audit.json  # FAULT INJECTION: simulate audit producing no output
+          echo 'not json' > audit.json  # FAULT INJECTION: simulate malformed audit output
 
           # Fail closed on every event when the audit itself broke (network,
           # registry, CLI error): advisory findings are a valid result and stay
