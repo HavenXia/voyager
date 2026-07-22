@@ -323,3 +323,5 @@ Gemini is a trademark of Google LLC. Claude is a trademark of Anthropic, PBC. Ch
   <p>Made with ❤️ by Jesse Zhang</p>
   <sub>GPLv3 License © 2026</sub>
 </div>
+
+<!-- security workflow validation: source-only change -->
